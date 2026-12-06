@@ -1,0 +1,50 @@
+backend:
+  name: github
+  repo: hammadzafar16april-pixel/vesper-gamerzz
+  branch: main
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+site_url: https://YOUR-NETLIFY-SITE.netlify.app
+display_url: https://YOUR-NETLIFY-SITE.netlify.app
+
+publish_mode: simple
+
+collections:
+  - name: "site"
+    label: "VesPer Website"
+    files:
+      - name: "main"
+        label: "Main Website Content"
+        file: "content/site.json"
+        format: "json"
+        fields:
+          - { label: "Brand Name", name: "brand", widget: "string" }
+          - { label: "Top Eyebrow Text", name: "eyebrow", widget: "string" }
+          - { label: "Main Heading (use | to split the gold line)", name: "heroTitle", widget: "string" }
+          - { label: "Hero Description", name: "heroDescription", widget: "text" }
+          - { label: "About Heading", name: "aboutTitle", widget: "string" }
+          - { label: "About Text", name: "aboutText", widget: "text" }
+          - label: "Social Links"
+            name: "socials"
+            widget: "list"
+            fields:
+              - { label: "Platform Name", name: "label", widget: "string" }
+              - { label: "Profile URL", name: "url", widget: "string" }
+          - label: "Games"
+            name: "games"
+            widget: "list"
+            fields:
+              - { label: "Game Name", name: "name", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+          - label: "Videos and Highlights"
+            name: "videos"
+            widget: "list"
+            required: false
+            fields:
+              - { label: "Video Title", name: "title", widget: "string" }
+              - { label: "Game", name: "game", widget: "string" }
+              - { label: "Platform", name: "platform", widget: "select", options: ["YouTube", "Instagram", "Facebook", "Other"] }
+              - { label: "Video URL", name: "url", widget: "string" }
+              - { label: "Thumbnail (optional)", name: "thumbnail", widget: "image", required: false }
