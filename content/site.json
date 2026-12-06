@@ -1,0 +1,37 @@
+{
+  "brand": "VESPER GAMERZZ",
+  "eyebrow": "THE NEXT LEVEL STARTS HERE",
+  "heroTitle": "PLAY HARD.|STAY LEGENDARY.",
+  "heroDescription": "Gaming is more than a match. It's a mindset. Welcome to the official home of VesPer Gamerzz.",
+  "aboutTitle": "BUILT FOR THE CLUTCH",
+  "aboutText": "A gaming creator focused on BGMI, competitive energy, entertaining gameplay and the moments worth replaying. New games, new challenges, same Vesper mindset.",
+  "socials": [
+    {
+      "label": "YouTube",
+      "url": "https://youtube.com/"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://instagram.com/"
+    },
+    {
+      "label": "Discord",
+      "url": "https://discord.com/"
+    },
+    {
+      "label": "Facebook",
+      "url": "https://facebook.com/"
+    }
+  ],
+  "games": [
+    {
+      "name": "BGMI",
+      "description": "Clutches, intense fights, highlights and squad moments."
+    },
+    {
+      "name": "MORE GAMES",
+      "description": "New titles, fresh challenges and all-round gaming content."
+    }
+  ],
+  "videos": []
+}
